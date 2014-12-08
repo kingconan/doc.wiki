@@ -1,0 +1,9 @@
+Welcome to the doc wiki!
+
+RecyclerView
+refs : 
+http://wiresareobsolete.com/2014/09/building-a-recyclerview-layoutmanager-part-1/
+http://www.bignerdranch.com/blog/recyclerview-part-1-fundamentals-for-listview-experts/
+
+InstaMaterial : 
+http://frogermcs.github.io/
