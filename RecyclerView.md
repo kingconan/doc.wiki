@@ -2,7 +2,7 @@
 
 2. The most important classes of the RecyclerView API
 
-ViewHolder	Holds all sub views that depend on the current item’s data
-LayoutManager	Places items within the available area
-ItemDecoration	Draws decorations around or on top of each item’s view
-ItemAnimator	Animates items when they are added, removed or reordered
+* ViewHolder	Holds all sub views that depend on the current item’s data
+* LayoutManager	Places items within the available area
+* ItemDecoration	Draws decorations around or on top of each item’s view
+* ItemAnimator	Animates items when they are added, removed or reordered
