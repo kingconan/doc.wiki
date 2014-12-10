@@ -10,3 +10,7 @@ http://www.bignerdranch.com/blog/recyclerview-part-1-fundamentals-for-listview-e
 InstaMaterial : 
 
 http://frogermcs.github.io/
+
+Git ：
+
+http://snowdream86.gitbooks.io/github-cheat-sheet/content/zh/index.html
