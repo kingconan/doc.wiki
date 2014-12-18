@@ -18,3 +18,7 @@ http://snowdream86.gitbooks.io/github-cheat-sheet/content/zh/index.html
 Advice : 
 
 https://github.com/futurice/android-best-practices
+
+Tools : 
+
+http://pastebin.com/fHZuEb7n
