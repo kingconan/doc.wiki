@@ -25,4 +25,5 @@ http://pastebin.com/fHZuEb7n
 
 Animation of Materials:
 
+http://www.androiddesignpatterns.com/2014/12/activity-fragment-transitions-in-android-lollipop-part1.html
 http://five.agency/the-shape-of-materials-to-come/
