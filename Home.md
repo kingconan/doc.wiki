@@ -22,3 +22,7 @@ https://github.com/futurice/android-best-practices
 Tools : 
 
 http://pastebin.com/fHZuEb7n
+
+Animation of Materials:
+
+http://five.agency/the-shape-of-materials-to-come/
