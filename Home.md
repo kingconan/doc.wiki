@@ -1,5 +1,11 @@
 Welcome to the doc wiki!
 
+Performance Tuning : 
+
+http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android
+
+http://www.curious-creature.com/docs/android-performance-case-study-1.html
+
 RecyclerView
 refs : 
 
