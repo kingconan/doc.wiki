@@ -6,6 +6,8 @@ http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-andro
 
 http://www.curious-creature.com/docs/android-performance-case-study-1.html
 
+http://lzyblog.com/2015/01/13/Android%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E8%AF%BE%E7%A8%8B%E7%BF%BB%E8%AF%91%EF%BC%88%E4%B8%80%EF%BC%89%EF%BC%9A%E6%B8%B2%E6%9F%93%E6%80%A7%E8%83%BD/
+
 RecyclerView
 refs : 
 
