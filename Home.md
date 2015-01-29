@@ -1,5 +1,9 @@
 Welcome to the doc wiki!
 
+Gradle For Umeng:
+
+https://github.com/umeng/umeng-muti-channel-build-tool/blob/master/Gradle/for1.11_build.gradle
+
 Performance Tuning : 
 
 http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android
