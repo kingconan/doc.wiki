@@ -6,6 +6,8 @@ https://github.com/umeng/umeng-muti-channel-build-tool/blob/master/Gradle/for1.1
 
 Performance Tuning : 
 
+http://wip.org/blog/android-memory-reduce-reuse-recycle/
+
 http://blog.venmo.com/hf2t3h4x98p5e13z82pl8j66ngcmry/performance-tuning-on-android
 
 http://www.curious-creature.com/docs/android-performance-case-study-1.html
