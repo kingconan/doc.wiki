@@ -6,6 +6,10 @@
 
 ### 使用appium-doctor检查环境，android需要设置android sdk和java sdk的环境变量
 
+### 安装python相关及pip
+
+### 使用pip安装appium python client
+
 参考链接
 
 https://testerhome.com/topics/315
