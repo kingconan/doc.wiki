@@ -27,7 +27,7 @@
 下面来说细节
 
 ## Jenkins Job Builder所在机器需要的工作
-------
+
 
 ####1. 先将jenkins job builder安装成功
 
@@ -92,7 +92,8 @@ shell cmd here
 
 
 ## Jenkins服务器
------------
+
+
 之前的jenkins job bulider将job配置文件部署到了Jenkins上，但是其中的部署脚本sh文件，需要自己手动部署到Jenkins，可以ssh到Jenkins服务器上，然后在指定的目录下编写对应的部署脚本
 
 注意，其中的ssh命令需要提前把公钥放到测试服务器，这样就可以不用密码直接访问测试服务器了。
@@ -128,13 +129,13 @@ ssh到Jenkins服务器后，进入到指定的目录后，输入 `vim filename`�
 
 
 ## 测试服务器
---------
+
+
 可以通过ssh命令来检测测试服务器的一些服务状态，确保web服务器及其他一些服务启动了。然后访问测试的服务（通过app或者后台），看看部署成功没有，成功了就可以进行测试了。
 
 
  
-     
--------------
+
 #附录
 1. Jenkins wiki： https://zh.wikipedia.org/wiki/Jenkins_(%E8%BD%AF%E4%BB%B6)
 2. Jenkins 官方： https://jenkins.io/
