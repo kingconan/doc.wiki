@@ -17,16 +17,27 @@
 
 自动部署的好处就是，一次编写部署脚本，可以通过jenkins（还有web界面）反复执行，而且是谁都可以通过简单的点击进行部署。
 自动部署的整个流程简述为
+
 1. 【Jenkins Job Builder所在机器】编写jenkins任务脚本，包括打包和部署任务，然后将该yaml或者json任务文件，部署到Jenkins所在机器
+
 2. 【Jenkins所在机器】，访问Jenkins，找到任务文件，执行
+
 3. 访问测试服务器，看是否部署成功
 
 下面来说细节
 
 ## Jenkins Job Builder所在机器需要的工作
 
+1. 先将jenkins job builder安装成功
 
+2. 配置jenkins_jobs.ini，指定jenkins所在服务器的地址及用户名密码
 
+3. 编写yaml或者json配置文件，建议把打包和部署分开。
+
+  * 其中打包主要是git源码，需要向开发要到代码地址，并且指定maven为打包工具
+  * 部署部分，主要是一些sh命令，将生成的war文件拷贝到测试服务器，并运行启动服务器等等
+
+        
 
 
 #附录
