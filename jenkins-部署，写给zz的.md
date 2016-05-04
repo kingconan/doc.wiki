@@ -7,7 +7,11 @@
 
 > 可以通过各种手段触发构建。例如提交给版本控制系统时被触发，也可以通过类似Cron的机制调度，也可以在其他的构建已经完成时，还可以通过一个特定的URL进行请求。
 
-2. 
+2. Jenkins job builder
+
+> 是一个便利的Jenkins任务配置工具，简单明了，支持yaml和json格式
+
+> Jenkins Job Builder takes simple descriptions of Jenkins jobs in YAML or JSON format and uses them to configure Jenkins. You can keep your job descriptions in human readable text format in a version control system to make changes and auditing easier. It also has a flexible template system, so creating many similarly configured jobs is easy.
 
 
 
