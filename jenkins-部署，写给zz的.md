@@ -40,7 +40,7 @@
    > 配置文件说明： http://docs.openstack.org/infra/jenkins-job-builder/definition.html#modules
 
 
-   * 其中打包主要是git源码，需要向开发要到代码地址，并且指定maven为打包工具，样例如下：
+  * 其中打包主要是git源码，需要向开发要到代码地址，并且指定maven为打包工具，样例如下：
     
   ```
 - job:
