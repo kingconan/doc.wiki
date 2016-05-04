@@ -1,5 +1,5 @@
 #基本概念
-1. Jenkins
+##Jenkins
 
 > Jenkins是一个用Java编写的开源的持续集成工具。在与Oracle发生争执后，项目从Hudson项目复刻。
 
@@ -7,11 +7,25 @@
 
 > 可以通过各种手段触发构建。例如提交给版本控制系统时被触发，也可以通过类似Cron的机制调度，也可以在其他的构建已经完成时，还可以通过一个特定的URL进行请求。
 
-2. Jenkins job builder
+##Jenkins job builder
 
 > 是一个便利的Jenkins任务配置工具，简单明了，支持yaml和json格式
 
 > Jenkins Job Builder takes simple descriptions of Jenkins jobs in YAML or JSON format and uses them to configure Jenkins. You can keep your job descriptions in human readable text format in a version control system to make changes and auditing easier. It also has a flexible template system, so creating many similarly configured jobs is easy.
+
+#如何工作
+
+自动部署的好处就是，一次编写部署脚本，可以通过jenkins（还有web界面）反复执行，而且是谁都可以通过简单的点击进行部署。
+自动部署的整个流程简述为
+1. 【Jenkins Job Builder所在机器】编写jenkins任务脚本，包括打包和部署任务，然后将该yaml或者json任务文件，部署到Jenkins所在机器
+2. 【Jenkins所在机器】，访问Jenkins，找到任务文件，执行
+3. 访问测试服务器，看是否部署成功
+
+下面来说细节
+
+## Jenkins Job Builder所在机器需要的工作
+
+
 
 
 
