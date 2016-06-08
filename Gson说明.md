@@ -25,3 +25,11 @@ http://paste.ofcode.org/gJrav8dnAWx9yc5FjHSNA2
     ClassA obj = new ClassA();
     Gson gson = new Gson();
     String json = gson.toJson(obj);
+
+##重命名属性名字
+有时候，json字符串里的key看起来不舒服，如果class根据key定义属性名字略尴尬，这时可以选择重命名
+    
+    class A{
+        @SerializedName("emp_id")//json字符串里的key
+        public int empId;//映射到类A里的字段
+    }
