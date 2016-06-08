@@ -4,7 +4,7 @@
 ## 从json字符串得到对应的object
 
 gson是用反射来搞得，所以想要得到对应的对象实例，必须先定义class。根据json的结构定义即可。
-{} 对应一个class，[]对应array，默认要保证变量名字和json字符串里的key一致，当然这一规则可以重写。
+`{ }` 对应一个class，`[ ]`对应array，默认要保证变量名字和json字符串里的key一致，当然这一规则可以重写。
     
 json的样子
 http://paste.ofcode.org/XfBCrRdFfsTSA2xq2Drr4H
