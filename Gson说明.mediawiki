@@ -24,5 +24,4 @@ http://paste.ofcode.org/gJrav8dnAWx9yc5FjHSNA2
     ClassA obj = new ClassA();
     Gson gson = new Gson();
     String json = gson.toJson(obj);
-    
-    
+        
