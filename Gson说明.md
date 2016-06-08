@@ -1,5 +1,5 @@
 # GSON使用说明
-首先官方地址 https://github.com/google/gson，可以看之，下面简单说几个用法。
+首先官方地址 https://github.com/google/gson 可以看之，下面简单说几个用法。
 
 ## 从json字符串得到对应的object
 
